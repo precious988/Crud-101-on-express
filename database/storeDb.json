@@ -1,0 +1,20 @@
+[
+  {
+    "id": "f8cc9427-9fa1-4a5c-b364-1d772a8539e1",
+    "storeName": "Chi's collection",
+    "goods": "Crop-top",
+    "unitPrice": "3000.00",
+    "quantity": "2 bells",
+    "totalPrice": 6000,
+    "isAvailable": true
+  },
+  {
+    "id": "f9ad7ef9-abe9-47ab-afa1-181995f8e0dc",
+    "storeName": "Globus",
+    "goods": "Lollipop",
+    "unitPrice": "800.00",
+    "quantity": "2 sachet",
+    "totalPrice": 2000,
+    "isAvailable": true
+  }
+]
